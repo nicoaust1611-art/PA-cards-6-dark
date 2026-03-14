@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>Psychoakustik Flashcards – Full</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Psychoakustik – Prüfungsflashcards</h1>
+<p>Alle Fragen aus der Liste als ausführliche Lernkarten.</p>
+
+<div class="topic" id="topic"></div>
+
+<div class="card" onclick="flipCard()">
+<div id="question" class="question"></div>
+<div id="answer" class="answer"></div>
+</div>
+
+<div class="buttons">
+<button onclick="prevCard()">Zurück</button>
+<button onclick="flipCard()">Antwort anzeigen</button>
+<button onclick="nextCard()">Weiter</button>
+</div>
+
+<script src="cards.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
